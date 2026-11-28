@@ -17,10 +17,13 @@ public interface EmprestimoRepository extends JpaRepository<Emprestimo, Long> {
     long countByUsuarioIdAndStatus(Long usuarioId, StatusEmprestimo status);
 
     // Para saber se um livro está emprestado agora
-    boolean existsByLivroIdAndStatus();
+    boolean existsByLivroIdAndStatus(Long livroId, StatusEmprestimo status);
 
     // Para impedir remover um usuário que tem empréstimos
     boolean existsByUsuarioId(Long usuarioId);
+
+    // Para impedir remover um livro que tem empréstimos no histórico
+    boolean existsByLivroId(Long livroId);
 
     // Histórico de um usuário
     Page<Emprestimo> findByUsuarioId(Long usuarioId, Pageable pageable);

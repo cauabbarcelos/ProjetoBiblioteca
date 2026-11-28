@@ -19,8 +19,8 @@ public class LivroMapper {
 
     // Copia os campos simples do request para um livro existente (usado no PUT)
     public void updateEntity(Livro livro, LivroRequest request) {
-        livro.setTitulo(request.tituloLivro());
-        livro.setIsbn(request.isbnLivro());
+        livro.setTitulo(request.titulo());
+        livro.setIsbn(request.isbn());
         livro.setAnoPublicacao(request.anoPublicacao());
     }
 

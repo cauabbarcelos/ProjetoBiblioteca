@@ -20,7 +20,7 @@ public class CategoriaMapper {
     // Copia os dados do request para uma categoria que já existe (usado no PUT)
 
     public void updateEntity(Categoria categoria, CategoriaRequest request) {
-        categoria.setNome(request.nameLivro());
+        categoria.setNome(request.nome());
         categoria.setDescricao(request.descricao());
     }
 

@@ -8,10 +8,10 @@ public record  LivroRequest (
 
         @NotBlank(message = "Titulo é obrigatorio")
         @Size(max = 150 , message = "O Titulo do livro deve ter no maximo 150 caracteres")
-        String tituloLivro,
+        String titulo,
 
         @Size(max = 50 , message = "O isbn deve ter no maximo 50 caracteres")
-        String isbnLivro,
+        String isbn,
 
         @Min(value = 1000, message = "Ano de publicação inválido")
         @Max(value = 2100, message = "Ano de publicação inválido")

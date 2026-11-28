@@ -5,9 +5,9 @@ import jakarta.validation.constraints.Size;
 
 public record CategoriaRequest(
 
-        @NotBlank(message = "Preecisa Informar qual o nome do livro")
+        @NotBlank(message = "Preecisa Informar qual o nome da categoria")
         @Size(max = 50 , message = "digite no maximo 50 caracteres")
-        String nameLivro,
+        String nome,
 
         @Size(max = 250 , message = "Descricao no maximo 250 caracteres ")
         String descricao)
